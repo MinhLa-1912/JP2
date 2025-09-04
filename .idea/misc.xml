@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/../../../thực hành - code/kì 2/Java2/class1/pom.xml" />
+        <option value="$PROJECT_DIR$/../../../thực hành - code/kì 2/Java2/class2/pom.xml" />
+        <option value="$PROJECT_DIR$/../../../thực hành - code/kì 2/Java2/class3/pom.xml" />
+        <option value="$PROJECT_DIR$/../../../thực hành - code/kì 2/Java2/class4/pom.xml" />
+        <option value="$PROJECT_DIR$/../../../thực hành - code/kì 2/Java2/class5/pom.xml" />
+        <option value="$PROJECT_DIR$/../../../thực hành - code/kì 2/Java2/class6/pom.xml" />
+        <option value="$PROJECT_DIR$/../../../thực hành - code/kì 2/Java2/class7/pom.xml" />
+      </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/../../../thực hành - code/kì 2/Java2/class5/pom.xml" />
+      </set>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="temurin-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/../../../thực hành - code/kì 2/Java2/out" />
+  </component>
+</project>
